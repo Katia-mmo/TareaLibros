@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Organizador de libros</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div id="imagen">
+        <img src="libros.png" alt="Mes del libro" width="1000">
+    </div>
+
+    <div id="taskContainer">
+        <h1>Lista de libros</h1>
+        <div class="inputContainer">
+            <label for="newTaskInput">Nombre del libro:</label>
+            <input type="text" id="newTaskInput" placeholder="Inserta un nuevo libro...">
+            
+            <label for="autor">Autor del libro:</label>
+            <input type="text" id="autor" placeholder="Inserta el autor del libro...">
+            <button id="addTaskBtn">Agregar libro</button>
+        </div>
+        <ul id="taskList">
+            <!-- Aquí se agregarán las tareas -->
+        </ul>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
